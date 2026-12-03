@@ -524,6 +524,9 @@ We have experience with this:
   have experimented with the McGill Microwave antennas, specifically
   the [3dBi](https://mappingnetwork.ca/products/mcgill-3dbi-tuned-antenna-us915) and [6dBi](https://mappingnetwork.ca/products/mcgill-microwave-6dbi-tuned-antenna-us915) antennas
 
+- some folks had good experience with [this Aliexpress vendor](https://www.aliexpress.com/item/1005006428104797.html?spm=a2g0o.order_list.order_list_main.5.53b71802bNTsUu) for
+  a Guizont 35cm antenna, with [this N connector](https://www.infinitecables.com/products/lmr-195-n-type-female-to-sma-rp-reverse-polarity-male-cable?variant=42809783681265)
+
 Note that, to connect those to (say) a Heltec, you will need
 adapters:
 
