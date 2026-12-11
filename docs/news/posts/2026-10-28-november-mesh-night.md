@@ -35,3 +35,12 @@ Richelieu street.
 [location]: https://foulab.org/location/
 [Google maps]: https://www.google.com/maps/place/999+Rue+du+Coll%C3%A8ge,+Montr%C3%A9al,+QC+H4C+2S2,+Canada
 [Suite 33B, 999 du Collège, Montréal, Québec, Canada, H4C 2S3]: https://www.openstreetmap.org/node/717702812
+
+## Notes
+
+- 20-25 present when counting, many more passed through, one of the largest mesh nights so far!
+- Saw Meshcore running [in a Nintendo and a Comodore](https://scoat.es/@sean/117560590615911138)
+- Tested [partyline](https://github.com/RFnexus/partyline), a Reticulum-based voice conferencing system that Just Worked
+- Witnessed a [biscuit cluster](https://biscuitshop.us/pages/biscuit-pro) with 8 antennas that took war
+  driving to a whole other level
+- Lots of fun and animated conversations!
