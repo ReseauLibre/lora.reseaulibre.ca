@@ -39,7 +39,7 @@ Richelieu street.
 ## Notes
 
 - 20-25 present when counting, many more passed through, one of the largest mesh nights so far!
-- Saw MeshCore running [in a Nintendo and a Commodore](https://scoat.es/@sean/117560590615911138)
+- Saw MeshCore running [in a Nintendo and a Tandy CoCo](https://scoat.es/@sean/117560590615911138)
 - Tested [`partyline`](https://github.com/RFnexus/partyline), a Reticulum-based voice conferencing system that Just Worked
 - Witnessed a [biscuit cluster](https://biscuitshop.us/pages/biscuit-pro) with 8 antennas that took war
   driving to a whole other level
