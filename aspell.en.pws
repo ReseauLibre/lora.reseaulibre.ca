@@ -1,4 +1,4 @@
-personal_ws-1.1 en 259 
+personal_ws-1.1 en 265 
 AEAD
 AES
 APRS
@@ -12,6 +12,7 @@ Anarcat
 Anarcat's
 Anarcho
 Ansible
+Balise
 Beaupré
 Brillant
 Brossard
@@ -109,6 +110,7 @@ Maubot
 McGill
 Meowlnir
 Mercier
+MeshChatX
 MeshCore
 MeshCore's
 MeshMapper
@@ -178,10 +180,12 @@ SenseCAP
 Sexualization
 ShareAlike
 Shawinigan
+Sideband
 Snowden
 Structurelessness
 Sud
 TCP
+TFT
 TLS
 TUI
 Telus
@@ -232,6 +236,7 @@ l'Énergie
 licensor
 lossy
 mAh
+mIRC
 microReticulum
 mkdocs
 métro
@@ -240,6 +245,7 @@ natively
 neurodiversity
 octicons
 omnidirectional
+pre
 prebuilt
 printemps
 reachability

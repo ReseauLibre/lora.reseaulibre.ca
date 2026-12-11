@@ -7,7 +7,7 @@ categories:
   - events
 ---
 
-# December 2nd Mesh night
+# December 2 Mesh night
 
 *I'm late!*
 
@@ -16,7 +16,7 @@ Wednesday of the month at [Foulab][], the Montreal hacker space.
 
  [Foulab]: https://foulab.org/
 
-Except I forgot to write this anouncement, so all you get is notes
+Except I forgot to write this announcement, so all you get is notes
 after the fact. Clearly, I'm slacking off here. I would welcome any
 help in doing those announcements and maintaining the site!
 
@@ -29,6 +29,6 @@ People...
 - helped wrap up the setup of a repeater for La Balise
 - preached about Reticulum
 - demoed Framework laptops
-- argued about the AI apocalyspe
-- experimented with [Reticulous](https://github.com/reticulous)
+- argued about the AI apocalypse
+- experimented with [`Reticulous`](https://github.com/reticulous)
 - about 15 folks

@@ -36,14 +36,14 @@ Québec, Canada, H4C 2S3][] ([Google maps][]).
 
 Demos:
 
-- Meshterm on a picocalc, cardputer zero, uconsole
-- the [Biscuit](https://biscuitshop.us/pages/biscuit-pro) wardriving tool
+- Meshterm on a `Picocalc`, `Cardputer` zero, `uConsole`
+- the [Biscuit](https://biscuitshop.us/pages/biscuit-pro) war driving tool
 - PRNS flashing and configuring repeaters with a the [PRNS
-  controller GUI](https://github.com/tonycowan/PRNS-Controller), complete with remote management pre-provsioned
+  controller GUI](https://github.com/tonycowan/PRNS-Controller), complete with remote management pre-provisioned
 
 Other:
 
 - anarcat helped someone get started on Heltec V4 TFT kits with
   Wadamesh and MeshCore
-- someone worked on a Reticulum demo for the [MTL-ATC](https://mtl-atc.org/)
-- makers worked on restoring a PDP-11 and a Nextcube
+- someone worked on a Reticulum demo for the [`MTL-ATC`](https://mtl-atc.org/)
+- makers worked on restoring a `PDP-11` and a `Nextcube`
