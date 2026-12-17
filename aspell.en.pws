@@ -1,4 +1,4 @@
-personal_ws-1.1 en 266 
+personal_ws-1.1 en 268 
 AEAD
 AES
 APRS
@@ -24,6 +24,7 @@ ChaChaPoly
 Cinny
 Cleeyv
 Cleeyv's
+CoCo
 Codeberg
 Collège
 Columba
@@ -189,6 +190,7 @@ TCP
 TFT
 TLS
 TUI
+Tandy
 Telus
 TikTok
 TimescaleDB
