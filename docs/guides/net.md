@@ -33,7 +33,7 @@ Bienvenue au Réseau Libre! Vous pouvez vous signaler avec: "Allo, ici NOM à EN
 Welcome to Réseau Libre net! Every Wednesday, you can check-in with: "Hello, this is NAME at LOCATION" I will acknowledge all checkins
 ```
 
-You can resend those messages a couple of times at, say, one to five
+You can resend those messages a couple of times at, say, five to 15
 minute intervals, as LoRa is lossy and some folks might not see all
 messages. If you are on a busy segment, you can also say:
 
@@ -59,9 +59,10 @@ salut NOM, bien recu en EMPLACEMENT sur N hops.
 ```
 
 It may feel redundant to include names in the messages, but this
-ensures all parties known which node you're replying to. If you've
-already made your location clear enough already, you can shorten the
-message and also welcome who you think are newcomers:
+ensures all parties known which node you're replying to.
+
+If you've already made your location clear enough already, you can
+shorten the message and also welcome who you think are newcomers:
 
 ```
 welcome to the mesh NAME! N hops.
