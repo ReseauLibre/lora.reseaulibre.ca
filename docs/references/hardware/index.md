@@ -521,6 +521,9 @@ We have experience with this:
   have experimented with the McGill Microwave antennas, specifically
   the [3dBi](https://mappingnetwork.ca/products/mcgill-3dbi-tuned-antenna-us915) and [6dBi](https://mappingnetwork.ca/products/mcgill-microwave-6dbi-tuned-antenna-us915) antennas
 
+- some folks had good experience with [this Aliexpress vendor](https://www.aliexpress.com/item/1005006428104797.html?spm=a2g0o.order_list.order_list_main.5.53b71802bNTsUu) for
+  a Gizont 55cm antenna, with [this N connector](https://www.infinitecables.com/products/lmr-195-n-type-female-to-sma-rp-reverse-polarity-male-cable?variant=42809783681265)
+
 Note that, to connect those to (say) a Heltec, you will need
 adapters:
 
@@ -563,7 +566,7 @@ are SMA-based.
     the further one, as shown on the image here. [This pigtail from
     Infinite
     Cables](https://www.infinitecables.com/products/lmr-195-n-type-male-to-sma-rp-reverse-polarity-male-cable?_pos=6&_sid=8005049e3&_ss=r&variant=42809779683569)
-    should work better.
+    should work better, and so should [this Robotshop](https://ca.robotshop.com/products/seeedstudio-rf-cable-rp-sma-male-to-n-type-female-300mm).
 
 === "Connector"
 

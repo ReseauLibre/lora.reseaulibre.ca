@@ -97,6 +97,7 @@ over time:
 | 2026-09-23 | 203-227  | N/A        |
 | 2026-10-01 | 201-232  | 7-22?      |
 | 2026-10-21 | 216-232  | 8-19       |
+| 2026-12-16 | 293-334  | 10-21      |
 
 Links used to extract those numbers:
 
@@ -659,7 +660,7 @@ We're using the defaults!
 - MeshCore: "US/Canada" preset (910.525 MHz, 62.5 kHz, SF7, CR5)
 - Meshtastic: "US" preset, LongFast (906.875 MHz, 250kHz, SF 11, CR5)
 - Reticulum: modified "Ottawa" preset (914.875 MHz, 125 kHz, SF9, CR7,
-  note that Ottawa uses SF7)
+  note that Ottawa uses SF7, and many folks in North America use SF8)
 
 For Reticulum, there is less standardization on those settings, so
 people often pick arbitrary numbers. Obviously, avoid the frequencies

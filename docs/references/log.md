@@ -10,6 +10,43 @@ We log the following fields:
 - location 
 - hops
 
+## 2026-12-16
+
+| time  | call sign              | name     | location       | hops |
+|-------|------------------------|----------|----------------|------|
+| 21:09 | smog                   |          | Rosemère       | 3    |
+| 21:10 | YUL-Ste-Julie-Carlitos | Carlitos | Ste-Julie      | 6    |
+| 21:09 | Shadnight              |          | sjsr           | 5    |
+| 21:13 | Mad Jap                | Claude   | Marieville     | 3    |
+| 21:13 | MG V4-Mini             | Marc     | Terrebonne     | 2    |
+| 21:14 | Bécancour Pierre       |          |                | 6    |
+| 21:12 | lolo                   |          | Ahuntsic       | 3    |
+| 21:14 | VE2MRV M5              | Mario    | Thetford Mines | 6    |
+| 21:14 | Archie                 | Matt     | Milton Parc    | 3    |
+| 21:17 | VE2VOM                 | Denis    | Victoriaville  | 5    |
+| 21:18 | Argon                  |          | Hochelaga      | 3    |
+| 21:19 | River Rat T-Deck       |          |                | 3    |
+| 21:21 | YUL-H2E-Observer       | Oots     | Villeray       | 2    |
+| 21:21 | VE2NCK_Nic             | Nic      | Sorel          | 6    |
+| 21:32 | Marx314-tt             | Marc     | Rosemont       | 2    |
+| 21:36 | VE2UM                  | Normand  | Saint-Hubert   | 3    |
+| 21:40 | Magister               |          | Saint-Eustache | 5    |
+
+Observed:
+
+- first contacts with Victoriaville, Thetford Mines
+- [334 nodes in the official map](https://map.meshcore.io/?zoom=6.42&lat=47.5195&lon=-72.1768), after  zooming out one level
+  because there were about 50 relays right in west island
+- [293 repeaters in MeshMapper](https://yul.meshmapper.net/leaderboard.php)
+- YUL-Little-Italy uptime: 57d 4h 54m
+- first net in almost two months, mesh still very much alive
+
+Announcements:
+
+- faucons will likely run out of battery and will be dearly missed
+- Canadian government says to [Prepare for major cyberattacks with
+  strong passwords, offline backups, cash on hand](https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735)
+
 ## 2026-10-21
 
 No contacts made for the first 20 minutes.
