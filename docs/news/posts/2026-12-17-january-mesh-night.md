@@ -2,43 +2,42 @@
 date:
   created: 2026-12-17
   actual:  2027-01-06
-title: January Mesh night
+title: Mesh night de janvier
 categories:
   - events
 ---
 
-# January 6th Mesh night
+# Mesh night du 6 janvier
 
-Just like every month, we're planning a Mesh Night meetup on the first
-Wednesday of the month at [Foulab][], the Montreal hacker space. This
-time it is right after new year, but we'll still be there, come
-celebrate the new year with usg!
+Comme à chaque mois, nous prévoyons une soirée "mesh" le premier
+mercredi du mois au [Foulab][], le hacker space de Montréal. Cette
+fois juste après le nouvel an, alors venez célébrer la nouvelle année
+avec nous!
 
  [Foulab]: https://foulab.org/
 
 <!-- more -->
 
-Mesh night is an informal meetup: people chat and work on radios and
-protocols like Reticulum, MeshCore and Meshtastic. Some folks also
-have devices for sale or demo projects.
+Les "mesh night" sont des rencontres informelles: les gens discutent
+et travaille sur des protocoles radio comme Reticulum, MeshCore ou
+Meshtastic. Certains ont aussi des appareils à vendre ou des projets à partager.
 
-Beginners are welcome! We are happy to answer your questions, but note
-that many people will be busy with their own work as well!
+Les néophytes sont bienvenu·e·s, nous serons heureux de répondre à vos
+questions, mais notez que plusieurs personnes seront occuppées à leurs
+propres projets également!
 
-If you're looking to get your hands on some hardware before buying, or
-buying some hardware you can look at first, or if you need to test an
-antenna, fix a broken device, or figure out how to make things work,
-Mesh night is for you.
+Si vous cherchez à mettre la main sur une radio avant de l'acheter,
+tester une antenne, réparer un appareil, ou comprendre comment tout ça
+fonctionne, Mesh night est pour vous.
 
-Join us on January 6th from 19:00 to 22:00!
+Venez nous voir au Mesh Night, ce 7 octobre de 19:00 à 22:00!
 
-Foulab's [location][] is [Suite 33B, 999 du Collège, Montréal, Québec,
-Canada, H4C 2S3][] ([Google maps][]), near the St-Henri metro. Ring
-the bell on the right, near the little light, if the door is
-locked. There is some parking behind the building, accessible from the
-Richelieu street.
+[Foulab se trouve][location] à la [Suite 33B, 999 du Collège, Montréal,
+Quebec, Canada, H4C 2S3][] ([Google maps][]), près du métro
+St-Henri. Sonnez la cloche sur la droite, près de la petite lumière,
+si la porte est barrée. Il y a du stationnement derrière le bâtiment,
+accessible de la rue Richelieu.
 
 [location]: https://foulab.org/location/
 [Google maps]: https://www.google.com/maps/place/999+Rue+du+Coll%C3%A8ge,+Montr%C3%A9al,+QC+H4C+2S2,+Canada
-[Suite 33B, 999 du Collège, Montréal, Québec, Canada, H4C 2S3]: https://www.openstreetmap.org/node/717702812
-
+[Suite 33B, 999 du Collège, Montréal, Quebec, Canada, H4C 2S3]: https://www.openstreetmap.org/node/717702812
