@@ -12,7 +12,7 @@ categories:
 Just like every month, we're planning a Mesh Night meetup on the first
 Wednesday of the month at [Foulab][], the Montreal hacker space. This
 time it is right after new year, but we'll still be there, come
-celebrate the new year with usg!
+celebrate the new year with us!
 
  [Foulab]: https://foulab.org/
 
