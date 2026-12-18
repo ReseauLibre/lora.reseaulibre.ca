@@ -30,7 +30,7 @@ Si vous cherchez à mettre la main sur une radio avant de l'acheter,
 tester une antenne, réparer un appareil, ou comprendre comment tout ça
 fonctionne, Mesh night est pour vous.
 
-Venez nous voir au Mesh Night, ce 7 octobre de 19:00 à 22:00!
+Venez nous voir au Mesh Night, le 6 janvier de 19:00 à 22:00!
 
 [Foulab se trouve][location] à la [Suite 33B, 999 du Collège, Montréal,
 Quebec, Canada, H4C 2S3][] ([Google maps][]), près du métro
